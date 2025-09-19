@@ -1,0 +1,124 @@
+<!-- ======= index.html ======= -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>نور — Web Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">نور — Web Dev</div>
+    <nav class="nav">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a class="cta" href="tel:01019938567">Call</a>
+      <a class="cta whatsapp" href="https://wa.me/201019938567" target="_blank">WhatsApp</a>
+    </nav>
+    <button class="menu-btn" aria-label="menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Build fast. Design sharp.</h1>
+        <p class="sub">Modern websites — Performance, UX, and polish.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">See Work</a>
+          <a class="btn outline" href="tel:01019938567">Hire me</a>
+          <a class="btn whatsapp" href="https://wa.me/201019938567" target="_blank">Chat on WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        
+        <div class="tile t1">Landing</div>
+        <div class="tile t2">Dashboard</div>
+        <div class="tile t3">E‑commerce</div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2 class="section-title">Selected Projects</h2>
+      <div class="projects-grid three-cols">
+        <!-- Project card template -->
+        <article class="card">
+          <div class="card-visual"> 
+            
+          </div>
+          <div class="card-body">
+            <h3>Project 1</h3>
+            <p class="muted">Description here...</p>
+            <div class="card-actions">
+              <a class="micro project-btn" href="https://680180dee9f6901510e9ddbc--taupe-cucurucho-a5f7cf.netlify.app/" target="_blank">View Project</a>
+              
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-visual">
+            
+          </div>
+          <div class="card-body">
+            <h3>Project 2</h3>
+            <p class="muted">Description here...</p>
+            <div class="card-actions">
+              <a class="micro" href="https://nourtc.github.io/seafood-website/">View Project</a>
+             
+            </div>
+          </div>
+          </article>
+
+          <article class="card">
+          <div class="card-visual">
+           
+          </div>
+          <div class="card-body">
+            <h3>Project 3</h3>
+            <p class="muted">Description here...</p>
+            <div class="card-actions">
+              <a class="micro" href="#">View Project</a>
+              
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>نور — Web Developer</h3>
+          <p class="muted">I focus on building clean interfaces and performant websites.</p>
+          <p class="muted">Skills: HTML, CSS, JavaScript, React, Next.js, Tailwind.</p>
+          <a class="btn" href="tel:01019938567">Contact</a>
+          <a class="btn whatsapp" href="https://wa.me/201019938567" target="_blank">WhatsApp</a>
+        </div>
+        <div class="skills-viz" aria-hidden="true">
+          <div class="skill-pill">Performance</div>
+          <div class="skill-pill">UX</div>
+          <div class="skill-pill">Responsive</div>
+          <div class="skill-pill">APIs</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Noor — Web Developer</p>
+    <p class="muted">Want it live? Deploy on Vercel or Netlify.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const btn = document.querySelector('.menu-btn');
+    const nav = document.querySelector('.nav');
+    btn.addEventListener('click', ()=> nav.classList.toggle('open'));
+  </script>
+</body>
+</html>
